@@ -1,9 +1,14 @@
+# RailMind project website
 
-RAIL-SECURTTY-BENCH is a domain-specific evaluation benchmark tailored for railway infrastructure security.
+[Project homepage](https://chaomacv.github.io/RAIL-SECURTTY-BENCH/)
 
-- [Project overview and benchmark](https://chaomacv.github.io/RAIL-SECURTTY-BENCH/)
-- [Interactive Data Engine](https://chaomacv.github.io/RAIL-SECURTTY-BENCH/data-engine/): controlled visual synthesis and MLLM-based textual supervision.
-- [RailMind implementation](https://github.com/chaomacv/RailMind)
+The bilingual project website presents RailMind, a multimodal railway inspection assistant, and connects four technical topics:
 
-The Data Engine can be visited independently or entered through the project navigation, method, benchmark and resource sections. Its first version provides image placeholders, bilingual explanations and interactive workflow demonstrations. See [the content guide](data-engine/README.md) to add actual images and reviewed examples.
+- [Training data](https://chaomacv.github.io/RAIL-SECURTTY-BENCH/training-data/)
+- [Benchmark and evaluation](https://chaomacv.github.io/RAIL-SECURTTY-BENCH/benchmark/)
+- [Model training](https://chaomacv.github.io/RAIL-SECURTTY-BENCH/models/)
+- [Harness engineering](https://chaomacv.github.io/RAIL-SECURTTY-BENCH/harness/)
 
+[RailMind source repository](https://github.com/chaomacv/RailMind)
+
+The earlier research overview and Data Engine remain accessible at their existing paths. The site is static; published comparison tables contain completed evaluation results, and interactive workflow illustrations are identified on the page.
