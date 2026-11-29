@@ -23,6 +23,38 @@ window.RAILMIND_MODEL_COMPARISON = {
       }
     },
     {
+      "benchmark": "MMMU_DEV_VAL:validation",
+      "name": "MMMU",
+      "split": "validation",
+      "source": "https://github.com/MMMU-Benchmark/MMMU",
+      "metric": "Accuracy",
+      "base": 52.0,
+      "tuned": 33.111111111111114,
+      "delta_pp": -18.888888888888886,
+      "higher_is_better": true,
+      "primary": true,
+      "protocol": {
+        "zh": "完整 validation 划分；主指标使用 MMMU 官方选项与开放问答解析评分，额外保留 VLMEvalKit exact_matching 对照。两模型使用相同输入、处理器与生成设置。",
+        "en": "Full validation split; primary Accuracy uses the official MMMU multiple-choice and open-response parser/scorer. VLMEvalKit exact_matching is retained separately. Both models use identical inputs, processor and generation settings."
+      }
+    },
+    {
+      "benchmark": "MMMU_DEV_VAL:validation",
+      "name": "MMMU",
+      "split": "validation",
+      "source": "https://github.com/MMMU-Benchmark/MMMU",
+      "metric": "VLMEvalKit exact-match Accuracy",
+      "base": 19.77777777777778,
+      "tuned": 40.88888888888889,
+      "delta_pp": 21.111111111111114,
+      "higher_is_better": true,
+      "primary": false,
+      "protocol": {
+        "zh": "完整 validation 划分；主指标使用 MMMU 官方选项与开放问答解析评分，额外保留 VLMEvalKit exact_matching 对照。两模型使用相同输入、处理器与生成设置。",
+        "en": "Full validation split; primary Accuracy uses the official MMMU multiple-choice and open-response parser/scorer. VLMEvalKit exact_matching is retained separately. Both models use identical inputs, processor and generation settings."
+      }
+    },
+    {
       "benchmark": "MMMU_Pro_10c:none",
       "name": "MMMU-Pro",
       "split": "test / 10 options",
@@ -241,7 +273,7 @@ window.RAILMIND_MODEL_COMPARISON = {
       1310720
     ]
   },
-  "completed_at": "2026-11-28T06:33:29Z",
+  "completed_at": "2026-11-29T08:10:11Z",
   "shared_localization": {
     "AP": 21.433414882974773,
     "AP50": 43.67129115860892,
