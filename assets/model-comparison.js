@@ -1,3 +1,4 @@
+/* Completed full-split paired evaluation; percentages and percentage-point changes. */
 window.RAILMIND_MODEL_COMPARISON = {
   "schema_version": 1,
   "status": "complete",
@@ -261,6 +262,134 @@ window.RAILMIND_MODEL_COMPARISON = {
         "zh": "固定完整划分；VLMEvalKit exact_matching；共享基模处理器；BF16、SDPA、贪心解码，最大输出 8192 tokens；原始响应与无效答案均保留。",
         "en": "Fixed full split; VLMEvalKit exact_matching; shared base processor; BF16, SDPA, greedy decoding, max 8192 output tokens; raw and invalid responses retained."
       }
+    },
+    {
+      "benchmark": "MMAD:standard-one-shot",
+      "name": "MMAD",
+      "split": "Standard 1-shot / full",
+      "source": "https://github.com/jam-cc/MMAD",
+      "metric": "Anomaly Detection Accuracy",
+      "base": 72.37091906084576,
+      "tuned": 74.84323938312257,
+      "delta_pp": 2.4723203222768007,
+      "higher_is_better": true,
+      "primary": false,
+      "protocol": {
+        "zh": "完整问题集；每张查询图配一张固定正常参考图；无额外领域知识；按任务评分，无法提取的答案计为错误。",
+        "en": "Full question set; one fixed normal reference per query; no extra domain knowledge; task-level scoring; unparseable answers count as incorrect."
+      }
+    },
+    {
+      "benchmark": "MMAD:standard-one-shot",
+      "name": "MMAD",
+      "split": "Standard 1-shot / full",
+      "source": "https://github.com/jam-cc/MMAD",
+      "metric": "Defect Classification Accuracy",
+      "base": 63.11105996599653,
+      "tuned": 62.14730720180092,
+      "delta_pp": -0.9637527641956112,
+      "higher_is_better": true,
+      "primary": false,
+      "protocol": {
+        "zh": "完整问题集；每张查询图配一张固定正常参考图；无额外领域知识；按任务评分，无法提取的答案计为错误。",
+        "en": "Full question set; one fixed normal reference per query; no extra domain knowledge; task-level scoring; unparseable answers count as incorrect."
+      }
+    },
+    {
+      "benchmark": "MMAD:standard-one-shot",
+      "name": "MMAD",
+      "split": "Standard 1-shot / full",
+      "source": "https://github.com/jam-cc/MMAD",
+      "metric": "Defect Localization Accuracy",
+      "base": 61.03549786529294,
+      "tuned": 62.91880365623025,
+      "delta_pp": 1.8833057909373139,
+      "higher_is_better": true,
+      "primary": false,
+      "protocol": {
+        "zh": "完整问题集；每张查询图配一张固定正常参考图；无额外领域知识；按任务评分，无法提取的答案计为错误。",
+        "en": "Full question set; one fixed normal reference per query; no extra domain knowledge; task-level scoring; unparseable answers count as incorrect."
+      }
+    },
+    {
+      "benchmark": "MMAD:standard-one-shot",
+      "name": "MMAD",
+      "split": "Standard 1-shot / full",
+      "source": "https://github.com/jam-cc/MMAD",
+      "metric": "Defect Description Accuracy",
+      "base": 70.74026566285315,
+      "tuned": 68.87053114967219,
+      "delta_pp": -1.8697345131809584,
+      "higher_is_better": true,
+      "primary": false,
+      "protocol": {
+        "zh": "完整问题集；每张查询图配一张固定正常参考图；无额外领域知识；按任务评分，无法提取的答案计为错误。",
+        "en": "Full question set; one fixed normal reference per query; no extra domain knowledge; task-level scoring; unparseable answers count as incorrect."
+      }
+    },
+    {
+      "benchmark": "MMAD:standard-one-shot",
+      "name": "MMAD",
+      "split": "Standard 1-shot / full",
+      "source": "https://github.com/jam-cc/MMAD",
+      "metric": "Defect Analysis Accuracy",
+      "base": 80.89813842973984,
+      "tuned": 79.23521375542322,
+      "delta_pp": -1.6629246743166277,
+      "higher_is_better": true,
+      "primary": false,
+      "protocol": {
+        "zh": "完整问题集；每张查询图配一张固定正常参考图；无额外领域知识；按任务评分，无法提取的答案计为错误。",
+        "en": "Full question set; one fixed normal reference per query; no extra domain knowledge; task-level scoring; unparseable answers count as incorrect."
+      }
+    },
+    {
+      "benchmark": "MMAD:standard-one-shot",
+      "name": "MMAD",
+      "split": "Standard 1-shot / full",
+      "source": "https://github.com/jam-cc/MMAD",
+      "metric": "Object Classification Accuracy",
+      "base": 91.58973354165458,
+      "tuned": 90.45762240087498,
+      "delta_pp": -1.1321111407795996,
+      "higher_is_better": true,
+      "primary": false,
+      "protocol": {
+        "zh": "完整问题集；每张查询图配一张固定正常参考图；无额外领域知识；按任务评分，无法提取的答案计为错误。",
+        "en": "Full question set; one fixed normal reference per query; no extra domain knowledge; task-level scoring; unparseable answers count as incorrect."
+      }
+    },
+    {
+      "benchmark": "MMAD:standard-one-shot",
+      "name": "MMAD",
+      "split": "Standard 1-shot / full",
+      "source": "https://github.com/jam-cc/MMAD",
+      "metric": "Object Analysis Accuracy",
+      "base": 83.80036860289255,
+      "tuned": 83.66346066796343,
+      "delta_pp": -0.13690793492911268,
+      "higher_is_better": true,
+      "primary": false,
+      "protocol": {
+        "zh": "完整问题集；每张查询图配一张固定正常参考图；无额外领域知识；按任务评分，无法提取的答案计为错误。",
+        "en": "Full question set; one fixed normal reference per query; no extra domain knowledge; task-level scoring; unparseable answers count as incorrect."
+      }
+    },
+    {
+      "benchmark": "MMAD:standard-one-shot",
+      "name": "MMAD",
+      "split": "Standard 1-shot / full",
+      "source": "https://github.com/jam-cc/MMAD",
+      "metric": "Mean task Accuracy",
+      "base": 74.79228330418219,
+      "tuned": 74.59088260215536,
+      "delta_pp": -0.2014007020268309,
+      "higher_is_better": true,
+      "primary": true,
+      "protocol": {
+        "zh": "完整问题集；每张查询图配一张固定正常参考图；无额外领域知识；按任务评分，无法提取的答案计为错误。",
+        "en": "Full question set; one fixed normal reference per query; no extra domain knowledge; task-level scoring; unparseable answers count as incorrect."
+      }
     }
   ],
   "settings": {
@@ -273,11 +402,17 @@ window.RAILMIND_MODEL_COMPARISON = {
       1310720
     ]
   },
-  "completed_at": "2026-11-29T08:10:11Z",
+  "completed_at": "2026-12-03T06:35:26Z",
+  "evaluation_completed_at": "2026-11-30T01:45:54Z",
   "shared_localization": {
-    "AP": 21.433414882974773,
-    "AP50": 43.67129115860892,
-    "AP75": 17.665381580737346,
-    "AP_small": 14.207920792079207
+    "status": "complete",
+    "dataset": "Railway test split",
+    "protocol": "COCO bbox AP, IoU .50:.05:.95, maxDets 100",
+    "metrics": {
+      "AP": 0.21433414882974772,
+      "AP50": 0.4367129115860892,
+      "AP75": 0.17665381580737347,
+      "AP_small": 0.14207920792079207
+    }
   }
 };
